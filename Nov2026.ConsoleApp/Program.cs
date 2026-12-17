@@ -1,7 +1,7 @@
-﻿using Nov2026.ConsoleApp;
+﻿using Nov2026.ConsoleApp.Services;
 
-//AdoDotNetService adoDotNetService = new AdoDotNetService();
-//adoDotNetService.Read();
+AdoDotNetService adoDotNetService = new AdoDotNetService();
+adoDotNetService.Read();
 
 //DapperService dapperService = new DapperService();
 ////dapperService.Read();

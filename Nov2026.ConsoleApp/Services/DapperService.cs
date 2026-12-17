@@ -1,13 +1,9 @@
 ﻿using Dapper;
 using Microsoft.Data.SqlClient;
-using System;
-using System.Collections.Generic;
+using Nov2026.ConsoleApp.Dtos;
 using System.Data;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
-namespace Nov2026.ConsoleApp;
+namespace Nov2026.ConsoleApp.Services;
 
 internal class DapperService
 {

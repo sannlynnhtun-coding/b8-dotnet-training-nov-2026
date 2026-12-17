@@ -6,7 +6,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Nov2026.ConsoleApp;
+namespace Nov2026.ConsoleApp.Services;
 
 internal class AdoDotNetService
 {

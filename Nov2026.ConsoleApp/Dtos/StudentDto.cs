@@ -1,6 +1,6 @@
 ﻿namespace Nov2026.ConsoleApp.Dtos;
 
-internal class StudentDto
+public class StudentDto
 {
     public int StudentId { get; set; }
 

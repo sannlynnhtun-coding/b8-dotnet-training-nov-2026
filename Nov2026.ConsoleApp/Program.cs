@@ -99,7 +99,7 @@ Console.ReadLine();
 public class Product // CompanyOne
 {
     public int ProductId; // read/write
-    public string ProductName = null; // null
+    public string ProductName;
     public decimal Price;
     public int Quantity;
     private DateTime CreatedDateTime;

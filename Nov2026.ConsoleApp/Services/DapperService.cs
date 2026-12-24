@@ -28,6 +28,12 @@ internal class DapperService
         {
             Console.WriteLine("Student Name: " + (++rowNo) + ". " + student.StudentName);
         }
+
+        for (int i = 0; i < lst.Count; i++)
+        {
+            StudentDto student = lst[i];
+            Console.WriteLine("Student Name: " + (++rowNo) + ". " + student.StudentName);
+        }
     }
 
     public void Create()

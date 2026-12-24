@@ -1,7 +1,6 @@
 ﻿using Nov2026.ConsoleApp.Services;
 using Nov2026.ConsoleApp;
-
-
+using Nov2026.ConsoleApp.Dtos;
 
 KbzPayWallet wallet = new("09980736056", 10000);
 wallet.Withdraw(1000); // 9000
